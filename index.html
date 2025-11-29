@@ -10,7 +10,7 @@
     <style>
         body{
             background-image:url('pumpkin.png');
-            background-size:100% 100%;
+            background-size:cover;
             background-repeat:no-repeat;
             background-attachment: fixed;
             text-align: center;
@@ -19,25 +19,48 @@
             align-items: center;
             flex-direction: column;
             height:100vh;
+            object-fit: contain;
+            overflow: hidden;
+            background-position:center;
         }
         h1::first-letter,span{
-        
-          color:#b45f06 ;   
+        display: ;
+            color:#b45f06 ;   
         } 
         
         
         h1{
             font-family:'Great Vibes';
+            font-size:109px;
 
         }
         h2{
             font-family: 'Flamenco';
+            font-size:62px;
         }
     </style>
 </head>
 <body>
     <h1>Happy <span>T </span>hanksgiving </h1>
     <h2>Enjoy yourself and 	eat loads!</h2>
-    
+    <form>
+        <input id="popcatopettal" type="text">
+        <input id="mottamatepetal" type="submit">
+        
+    </form>
+    <div id="painting"></div>
+    <script>
+        const peachcream = document.getElementById("mottamatepetal");
+        const mangocream = document.getElementById("painting");
+
+        peachcream.addEventListener("click",function(e){
+         e.preventDefault();
+         const newparagraph = document.createElement("p");
+         const text = document.getElementById('popcatopettal');
+         newparagraph.innerHTML = text.value;
+         mangocream.appendChild(newparagraph);
+
+        })
+    </script>
 </body>
 </html>
